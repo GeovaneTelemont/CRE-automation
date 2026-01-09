@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "vtal-automation"
+version = "0.1.0"
+description = "Automação de relatórios V.tal"
+authors = ["Geovane"]
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pyqt6 = "*"
+playwright = "*"
+fastapi = "*"
+uvicorn = "*"
+apscheduler = "*"
+sqlalchemy = "*"
+python-dotenv = "*"
+cryptography = "*"
+requests = "*"
+
+[tool.poetry.group.dev.dependencies]
+black = "*"
+pytest = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,8 @@
+settings.json
+storage_state.json
+*__pycache__*
+app/automation/__pycache__*
+app/ui/__pycache__*
+.vscode/
+poetry.lock
+
